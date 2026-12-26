@@ -1,7 +1,7 @@
 # Spoon Clan – test version
 
-This repository only holds the built test version of the Spoon Clan app (web) and links to Android test builds.
+This repository holds the Android test builds. The web version moved to spoonclan.app; old links here forward to it.
 The source code is private.
 
-- Web test version: https://pixel-mixel.github.io/spoon-clan-web/
+- Web test version: https://spoonclan.app/app/
 - Questions or problems: hello@spoonclan.app
